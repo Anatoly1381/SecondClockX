@@ -276,6 +276,7 @@
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = "";
 				"INFOPLIST_KEY_ITSAppUsesNonExemptEncryption[sdk=*]" = "";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -307,6 +308,7 @@
 				INFOPLIST_KEY_CFBundleDisplayName = SecondClockX;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = "";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
