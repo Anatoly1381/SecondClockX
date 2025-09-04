@@ -10,9 +10,22 @@
 		EE5D53A32E6967FC00E9B84A /* SecondClockX.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SecondClockX.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		EED6B0D52E69B67700B504B1 /* Exceptions for "SecondClockX" folder in "SecondClockX" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = EE5D53A22E6967FC00E9B84A /* SecondClockX */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		EE5D53A52E6967FC00E9B84A /* SecondClockX */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				EED6B0D52E69B67700B504B1 /* Exceptions for "SecondClockX" folder in "SecondClockX" target */,
+			);
 			path = SecondClockX;
 			sourceTree = "<group>";
 		};
@@ -253,12 +266,15 @@
 				CODE_SIGN_ENTITLEMENTS = SecondClockX/SecondClockX.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 9;
 				DEVELOPMENT_TEAM = 7LDRVKB8R4;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SecondClockX/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = SecondClockX;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = "";
+				"INFOPLIST_KEY_ITSAppUsesNonExemptEncryption[sdk=*]" = "";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -282,12 +298,14 @@
 				CODE_SIGN_ENTITLEMENTS = SecondClockX/SecondClockX.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 9;
 				DEVELOPMENT_TEAM = 7LDRVKB8R4;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SecondClockX/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = SecondClockX;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = "";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
